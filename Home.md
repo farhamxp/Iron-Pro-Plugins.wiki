@@ -10,7 +10,7 @@ plugin_su |
   
 tar zcvf plugin_su-PluginName.tar.gz plugin_su
 
-### FileName: must be without any space and dash(-) jusut use '_' for space or seprate words.
+### FileName: must be without any space and dash(-) just use '_' for space or seprate words.
 
 ## OutputFile example :  
 plugin_su-FSCamN_V2_MNASR.tar.gz ( start with plugin_su- , without space and dash in filename and ends with .tar.gz)
